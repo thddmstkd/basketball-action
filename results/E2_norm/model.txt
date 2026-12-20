@@ -1,0 +1,15 @@
+ActionMLP(
+  (network): Sequential(
+    (0): Flatten(start_dim=1, end_dim=-1)
+    (1): Linear(in_features=1170, out_features=128, bias=True)
+    (2): ReLU()
+    (3): Linear(in_features=128, out_features=64, bias=True)
+    (4): ReLU()
+    (5): Linear(in_features=64, out_features=4, bias=True)
+  )
+)
+
+입력 텐서: (batch, 30, 39)
+파라미터 수: 158,404
+최종 학습 epoch: 19 (fold best epoch [25, 9, 14, 26, 19])
+학습 샘플 120개 / 클립 25개 {'jump_shot': 8, 'layup': 3, 'dribble': 7, 'chest_pass': 7}

@@ -1,0 +1,10 @@
+# 원본 영상(얼굴 나옴)과 데모 영상은 레포에 올리지 않음 -> 키포인트만 올림
+data/raw_videos/
+data/inbox/
+data/dataset/
+results/demo.mp4
+*.mp4
+*.mov
+__pycache__/
+*.pyc
+.vscode/

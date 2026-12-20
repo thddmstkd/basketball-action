@@ -1,0 +1,12 @@
+# 권장: Python 3.9 (3.9 / 3.12 새 가상환경에서 설치 후 실행 확인)
+# pip install -r requirements.txt
+# 학습·평가(p1_2~p5, p7, p8)는 numpy · torch · matplotlib 만 있으면 됨
+# mediapipe 는 영상 -> 키포인트(p1), 데모 영상(p6)에만 필요 (Python 3.12 이하 지원)
+numpy<2 ; python_version < "3.13"
+numpy ; python_version >= "3.13"
+matplotlib
+pillow
+opencv-python
+mediapipe==0.10.21 ; python_version < "3.13"
+protobuf==4.25.3 ; python_version < "3.13"
+torch>=2.0

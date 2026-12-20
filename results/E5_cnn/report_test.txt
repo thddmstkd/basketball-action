@@ -1,0 +1,33 @@
+[E5_cnn] 테스트 클립 20개 | 정확도 0.750 | macro F1 0.748
+
+class        precision recall  f1   (n)
+jump_shot         0.75   0.67  0.71  (9)
+layup             1.00   1.00  1.00  (4)
+dribble           1.00   1.00  1.00  (4)
+chest_pass        0.25   0.33  0.29  (3)
+
+각도별 정확도:
+  front  1.00  (4개)
+  side   0.80  (10개)
+  diag   0.50  (6개)
+
+사람별 정확도 (다른 사람에게서 어디서 틀리는지):
+  t21    1.00  (1개)
+  t28    1.00  (1개)
+  t29    0.00  (1개)
+  t30    1.00  (1개)
+  t31    1.00  (1개)
+  t32    1.00  (1개)
+  t33    1.00  (1개)
+  t34    0.00  (1개)
+  t36    0.75  (12개)
+일반 클립 정확도 0.75 (20개)
+
+가장 많이 헷갈린 쌍: 점프슛 -> 체스트 패스 (3개), 반대 방향 2개
+
+틀린 클립 (다시 보고 원인 적기):
+  jump_shot/t36_diag_1           정답 jump_shot  예측 chest_pass 확신도 0.65
+  jump_shot/t36_diag_set1        정답 jump_shot  예측 chest_pass 확신도 0.61
+  jump_shot/t36_side_2           정답 jump_shot  예측 chest_pass 확신도 0.62
+  chest_pass/t29_side_1          정답 chest_pass 예측 jump_shot  확신도 0.98
+  chest_pass/t34_diag_1          정답 chest_pass 예측 jump_shot  확신도 0.75

@@ -1,0 +1,17 @@
+ActionCNN(
+  (conv): Sequential(
+    (0): Conv1d(41, 64, kernel_size=(5,), stride=(1,), padding=(2,))
+    (1): ReLU()
+    (2): Conv1d(64, 64, kernel_size=(5,), stride=(1,), padding=(2,))
+    (3): ReLU()
+  )
+  (head): Sequential(
+    (0): Dropout(p=0.3, inplace=False)
+    (1): Linear(in_features=64, out_features=4, bias=True)
+  )
+)
+
+입력 텐서: (batch, 30, 41)
+파라미터 수: 33,988
+최종 학습 epoch: 42 (fold best epoch [52, 42, 45, 14, 10])
+학습 샘플 450개 / 클립 25개 {'jump_shot': 8, 'layup': 3, 'dribble': 7, 'chest_pass': 7}
